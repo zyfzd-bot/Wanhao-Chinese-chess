@@ -1,8 +1,14 @@
 # 婉皓象棋 · 离线开源版
 
-一款能在浏览器里断网玩的中国象棋。可以和电脑下一盘计时棋，也可以从卧槽马、双车错、侧面虎开始练习杀法。
+在手机或电脑上和电脑下一盘中国象棋，也可以用 9 道残局练习一步杀到三步杀。游戏无需注册，断网也能玩。
 
-**解压后用浏览器打开 [index.html](index.html) 即可开局。** 这个文件已经包含全部代码、字体和题目，可以单独复制到其他设备，无需安装依赖或登录。
+**[下载 Android v1.0.1](https://raw.githubusercontent.com/zyfzd-bot/Wanhao-Chinese-chess/main/Android/apk/wanhao-chess-v1.0.1.apk)**　｜　[安卓安装与校验](Android/apk/README.md)　｜　[下载网页版 HTML](https://github.com/zyfzd-bot/Wanhao-Chinese-chess/raw/refs/heads/main/index.html)
+
+| 使用方式 | 如何开始 |
+| --- | --- |
+| 安卓手机 | 安装 APK 后点击「婉皓象棋」。支持离线启动，旧设备请先查看兼容性说明。 |
+| 电脑或平板 | 保存根目录的 [index.html](index.html)，用浏览器打开。字体、棋盘和引擎都在这个文件里。 |
+| 开发与修改 | [网页源码](src/) 和 [安卓源码](Android/source/) 分开维护。安卓安装包包含额外的 WebView 启动检测。 |
 
 ![婉皓象棋开源版的棋盘、双方时钟与着法记录](docs/game.jpg)
 
@@ -32,7 +38,9 @@
 
 本版不含联网匹配、好友约战、账号、排位、棋力测评、运营后台、增值服务、引擎训练和高级特效。包内没有个人对局记录、外部开局库、第三方引擎或权重。页面不请求外部资源。
 
-## 修改与构建
+## 构建网页版
+
+安卓版本的源文件、安装包和版本记录见 [Android 离线版说明](Android/apk/README.md)。以下步骤仅适用于网页版。
 
 建议使用近期版本的 Chrome、Edge、Firefox 或 Safari。手机文件管理器若只显示文件预览，请选择用浏览器打开。也可以把单个 `index.html` 放到静态网站目录。若站点额外设置了内容安全策略，请允许本页内嵌的脚本、样式、字体和 Blob Worker。
 
